@@ -1,0 +1,4 @@
+.env
+wp-content/database/
+wp-content/uploads/
+wp-content/cache/
