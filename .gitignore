@@ -1,4 +1,5 @@
 .env
+.mcp.json
 wp-content/database/
 wp-content/uploads/
 wp-content/cache/
